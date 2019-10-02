@@ -61,33 +61,33 @@
 ==Построение фасада для домашнего кинотеатра==
 
 public class HomeTheaterFacade { //Композиция: компоненты подсистемы, которые мы собираемся использовать.
- #:Amplifier amp;
- #:Tuner tuner;
- #:DvdPlayer dvd;
- #:CdPlayer cd;
- #:Projector projector;
- #:TheaterLights lights;
- #:Screen screen;
- #:PopcornPopper popper;
- #:public HomeTheaterFacade(Amplifier amp,   //В конструкторе фасада
- #:#:#:Tuner tuner,                          //передаются ссылки
- #:#:#:DvdPlayer dvd,                        //на все компоненты.
- #:#:#:CdPlayer cd,                          //Фасад присваивает их
- #:#:#:Projector projector,                  //соответствующим
- #:#:#:Screen screen,                        //переменным экземпляра.
- #:#:#:TheaterLights lights,
- #:#:#:PopcornPopper popper) {
- #:#:this.amp = amp;
- #:#:this.tuner = tuner;
- #:#:this.dvd = dvd;
- #:#:this.cd = cd;
- #:#:this.projector = projector;
- #:#:this.screen = screen;
- #:#:this.lights = lights;
- #:#:this.popper = popper;
- #:}
- #:#:// Другие методы
-}
+ #: Amplifier amp;
+ #: Tuner tuner;
+ #: DvdPlayer dvd;
+ #: CdPlayer cd;
+ #: Projector projector;
+ #: TheaterLights lights;
+ #: Screen screen;
+ #: PopcornPopper popper;
+ #: public HomeTheaterFacade(Amplifier amp,   //В конструкторе фасада
+ #:#:#: Tuner tuner,                          //передаются ссылки
+ #:#:#: DvdPlayer dvd,                        //на все компоненты.
+ #:#:#: CdPlayer cd,                          //Фасад присваивает их
+ #:#:#: Projector projector,                  //соответствующим
+ #:#:#: Screen screen,                        //переменным экземпляра.
+ #:#:#: TheaterLights lights,
+ #:#:#: PopcornPopper popper) {
+ #:#: this.amp = amp;
+ #:#: this.tuner = tuner;
+ #:#: this.dvd = dvd;
+ #:#: this.cd = cd;
+ #:#: this.projector = projector;
+ #:#: this.screen = screen;
+ #:#: this.lights = lights;
+ #:#: this.popper = popper;
+ #: }
+ #:#: // Другие методы
+#: }
 ----
 
 ''' === Реализация упрощенного интерфейса === '''
