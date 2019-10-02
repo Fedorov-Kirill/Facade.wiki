@@ -30,7 +30,7 @@
 
 ----
 
-=Файл=
+=Файл amplifier.cpp=
 
  Amplifier::Amplifier(QString description)
  {
