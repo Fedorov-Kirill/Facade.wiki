@@ -95,11 +95,11 @@
  public void watchMovie(String movie) {
  : System.out.println(“Get ready to watch a movie...”);  //Метод watchMovie() выполняет
  : popper.on();                                          //те же операции, которые ранее
- : popper.pop();                                         //выполнялись нами вручную. Обратите
- : lights.dim(10);                                       //внимание: выполнение каждой операции
- : screen.down();                                        //делегируется соответствующему
- : projector.on();                                       //компоненту подсистемы.
- : projector.wideScreenMode();
+ : popper.pop();                                         //выполнялись нами вручную.
+ : lights.dim(10);                                       // Обратите внимание: 
+ : screen.down();                                        //выполнение каждой операции 
+ : projector.on();                                       //делегируется соответствующему
+ : projector.wideScreenMode();                           //компоненту подсистемы.
  : amp.on();
  : amp.setDvd(dvd);
  : amp.setSurroundSound();
