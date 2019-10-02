@@ -92,31 +92,31 @@ public class HomeTheaterFacade { //Композиция: компоненты п
 
 ''' === Реализация упрощенного интерфейса === '''
 
-<nowiki> public void watchMovie(String movie) {
-   System.out.println(“Get ready to watch a movie...”);   //Метод watchMovie() выполняет
- popper.on();                                           //те же операции, которые ранее
- popper.pop();                                          //выполнялись нами вручную. Обратите
- lights.dim(10);                                        //внимание: выполнение каждой операции
- screen.down();                                         //делегируется соответствующему
- projector.on();                                        //компоненту подсистемы.
- projector.wideScreenMode();
- amp.on();
- amp.setDvd(dvd);
- amp.setSurroundSound();
- amp.setVolume(5);
- dvd.on();
- dvd.play(movie);
+ public void watchMovie(String movie) {
+: System.out.println(“Get ready to watch a movie...”);   //Метод watchMovie() выполняет
+: popper.on();                                           //те же операции, которые ранее
+: popper.pop();                                          //выполнялись нами вручную. Обратите
+: lights.dim(10);                                        //внимание: выполнение каждой операции
+: screen.down();                                         //делегируется соответствующему
+: projector.on();                                        //компоненту подсистемы.
+: projector.wideScreenMode();
+: amp.on();
+: amp.setDvd(dvd);
+: amp.setSurroundSound();
+: amp.setVolume(5);
+: dvd.on();
+: dvd.play(movie);
 }
 public void endMovie() {
- System.out.println(“Shutting movie theater down...”);    //Метод endMovie() выключает
- popper.off();                                            //всю аппаратуру за нас. И снова
- lights.on();                                             //каждая операция делегируется
- screen.up();                                             //соответствующему компоненту
- projector.off();                                         //подсистемы.
- amp.off();
- dvd.stop();
- dvd.eject();
- dvd.off();
-} </nowiki>
+: System.out.println(“Shutting movie theater down...”);    //Метод endMovie() выключает
+: popper.off();                                            //всю аппаратуру за нас. И снова
+: lights.on();                                             //каждая операция делегируется
+: screen.up();                                             //соответствующему компоненту
+: projector.off();                                         //подсистемы.
+: amp.off();
+: dvd.stop();
+: dvd.eject();
+: dvd.off();
+} 
 
 
