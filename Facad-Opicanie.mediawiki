@@ -93,7 +93,7 @@ public class HomeTheaterFacade { //Композиция: компоненты п
 ''' === Реализация упрощенного интерфейса === '''
 
 <nowiki> public void watchMovie(String movie) {
- System.out.println(“Get ready to watch a movie...”);   //Метод watchMovie() выполняет
+   System.out.println(“Get ready to watch a movie...”);   //Метод watchMovie() выполняет
  popper.on();                                           //те же операции, которые ранее
  popper.pop();                                          //выполнялись нами вручную. Обратите
  lights.dim(10);                                        //внимание: выполнение каждой операции
