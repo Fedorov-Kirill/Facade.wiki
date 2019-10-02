@@ -1,0 +1,38 @@
+=Файл screen.h=
+
+ #include <QString>
+ #include <iostream>
+ 
+ using namespace std;
+ 
+ class Screen
+ {
+ private:
+     QString description;
+ public:
+     Screen(QString description);
+     void up();
+     void down();
+     QString toString();
+ };
+
+----
+
+=Файл screen.cpp=
+ Screen::Screen(QString description)
+ {
+     this->description = description;
+ }
+ 
+ void Screen::up() {
+     cout << description.toStdString() << " going up" << endl;
+ }
+ 
+ void Screen::down() {
+     cout << description.toStdString() << " going down" << endl;
+ }
+ 
+ 
+ QString Screen::toString() {
+     return description;
+ }
