@@ -1,6 +1,6 @@
 =Файл amplifier=
- #include <QString>
- #include <iostream>
+ #include<QString>
+ #include<iostream>
  
  class Tuner;
  class DvdPlayer;
