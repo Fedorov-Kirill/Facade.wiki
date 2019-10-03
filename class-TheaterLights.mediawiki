@@ -1,0 +1,42 @@
+= Файл theaterlights.h =
+
+ #include <QString>
+ #include <iostream>
+ 
+ using namespace std;
+ 
+ class TheaterLights
+ {
+ private:
+     QString description;
+ public:
+     TheaterLights(QString description);
+     void on();
+     void off();
+     void dim(int level);
+     QString toString();
+ };
+----
+
+= = Файл theaterlights.cpp =
+ TheaterLights::TheaterLights(QString description)
+ {
+     this->description = description;
+ }
+ 
+ void TheaterLights::on() {
+     cout << description.toStdString() << " on" << endl;
+ }
+ 
+ void TheaterLights::off() {
+     cout << description.toStdString() << " off" << endl;
+ }
+ 
+ void TheaterLights::dim(int level) {
+     cout << description.toStdString() << " dimming to " << level  << "%" << endl;
+ }
+ 
+ QString TheaterLights::toString() {
+     return description;
+ }
+
